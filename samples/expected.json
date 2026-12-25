@@ -1,0 +1,45 @@
+{
+ "mbox": [
+  "spotify",
+  "amazon",
+  "apple",
+  "github",
+  "notion",
+  "canva",
+  "linkedin",
+  "handshake",
+  "venmo",
+  "cashapp",
+  "paypal",
+  "chase",
+  "chegg",
+  "quizlet",
+  "adobe",
+  "mathworks",
+  "microsoft",
+  "discord",
+  "instagram",
+  "uber",
+  "doordash",
+  "netflix",
+  "zoom",
+  "steam",
+  "southwest",
+  "unidays",
+  "ticketmaster",
+  "grammarly",
+  "duolingo",
+  "sheerid"
+ ],
+ "mboxUnknown": [
+  "fooapp.io",
+  "pixelplant.example"
+ ],
+ "olm": [
+  "spotify",
+  "github",
+  "venmo",
+  "canva",
+  "handshake"
+ ]
+}

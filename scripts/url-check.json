@@ -1,0 +1,330 @@
+{
+ "venmo": {
+  "url": "https://account.venmo.com/settings/profile",
+  "result": "200 https://id.venmo.com/signin?country.x=US&locale.x=en&ctxId=AAEd4bcTMQgs1BT1fwpkfOHMgKxG49Cu948CcU11ZP-Y9Q0cLaJqvnwDzDt-pL2_P3Po5s9akeZwmeSLS3KKuf4="
+ },
+ "cashapp": {
+  "url": "https://cash.app/help/us/en-us/3127-update-email-or-phone-number",
+  "result": "200 https://cash.app/help/us/en-us/3127-update-email-or-phone-number"
+ },
+ "paypal": {
+  "url": "https://www.paypal.com/myaccount/settings/",
+  "result": "200 https://www.paypal.com/signin?returnUri=https%3A%2F%2Fwww.paypal.com%2Fmyaccount%2Fprofile&state=%2F"
+ },
+ "zelle": {
+  "url": "https://www.zellepay.com/support",
+  "result": "200 https://www.zelle.com/help-center"
+ },
+ "chase": {
+  "url": "https://www.chase.com/",
+  "result": "200 https://www.chase.com/"
+ },
+ "bofa": {
+  "url": "https://www.bankofamerica.com/",
+  "result": "200 https://www.bankofamerica.com/"
+ },
+ "wellsfargo": {
+  "url": "https://www.wellsfargo.com/",
+  "result": "200 https://www.wellsfargo.com/"
+ },
+ "capitalone": {
+  "url": "https://www.capitalone.com/",
+  "result": "200 https://www.capitalone.com/"
+ },
+ "discover": {
+  "url": "https://www.discover.com/",
+  "result": "200 https://www.discover.com/"
+ },
+ "amex": {
+  "url": "https://www.americanexpress.com/",
+  "result": "200 https://www.americanexpress.com/"
+ },
+ "citi": {
+  "url": "https://www.citi.com/",
+  "result": "200 https://www.citi.com/"
+ },
+ "campusfederal": {
+  "url": "https://www.campusfederal.org/",
+  "result": "200 https://www.campusfederal.org/"
+ },
+ "navyfederal": {
+  "url": "https://www.navyfederal.org/",
+  "result": "200 https://www.navyfederal.org/"
+ },
+ "robinhood": {
+  "url": "https://robinhood.com/account/settings",
+  "result": "200 https://robinhood.com/account/settings"
+ },
+ "studentaid": {
+  "url": "https://studentaid.gov/settings",
+  "result": "200 https://studentaid.gov/settings"
+ },
+ "salliemae": {
+  "url": "https://www.salliemae.com/",
+  "result": "200 https://www.salliemae.com/"
+ },
+ "nelnet": {
+  "url": "https://nelnet.studentaid.gov/",
+  "result": "403 https://nelnet.studentaid.gov/"
+ },
+ "mohela": {
+  "url": "https://mohela.studentaid.gov/",
+  "result": "200 https://mohela.studentaid.gov/"
+ },
+ "creditkarma": {
+  "url": "https://www.creditkarma.com/myprofile/",
+  "result": "200 https://www.creditkarma.com/Error_Credit_Karma.htm?referenceerror=18.f172cd17.1793240969.58cdcb5d"
+ },
+ "spotify": {
+  "url": "https://www.spotify.com/account/profile/",
+  "result": "200 https://accounts.spotify.com/en/login?continue=https%3A%2F%2Fwww.spotify.com%2Fus%2Faccount%2Fprofile%2F"
+ },
+ "amazon": {
+  "url": "https://www.amazon.com/ax/account/manage",
+  "result": "200 https://www.amazon.com/ax/claim?arb=7ca8659b-4ad3-4cef-93fa-60a86f3a9df3"
+ },
+ "apple": {
+  "url": "https://account.apple.com/",
+  "result": "200 https://account.apple.com/"
+ },
+ "github": {
+  "url": "https://github.com/settings/emails",
+  "result": "200 https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsettings%2Femails"
+ },
+ "unidays": {
+  "url": "https://www.myunidays.com/US/en-US/account/settings",
+  "result": "200 https://www.myunidays.com/US/en-US/account/register"
+ },
+ "sheerid": {
+  "url": "https://www.sheerid.com/shoppers/",
+  "result": "200 https://shop.sheerid.com/"
+ },
+ "youtube": {
+  "url": "https://myaccount.google.com/email",
+  "result": "200 https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/email&followup=https://myaccount.google.com/email&osid=1&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-419224312:1793240969771214"
+ },
+ "adobe": {
+  "url": "https://account.adobe.com/profile",
+  "result": "200 https://account.adobe.com/profile"
+ },
+ "microsoft": {
+  "url": "https://account.microsoft.com/profile",
+  "result": "200 https://account.microsoft.com/account?silentSignInAttempt=1&ru=https%3A%2F%2Faccount.microsoft.com%2Fprofile%3FsilentSignInAttempt%3D1&destrt=profile-landing&pageName=Account"
+ },
+ "notion": {
+  "url": "https://www.notion.com/help/account-settings",
+  "result": "200 https://www.notion.com/help/account-settings"
+ },
+ "canva": {
+  "url": "https://www.canva.com/settings/your-account",
+  "result": "200 https://www.canva.com/login/?redirect=%2Fsettings%2Fyour-account"
+ },
+ "grammarly": {
+  "url": "https://account.grammarly.com/",
+  "result": "200 https://www.grammarly.com/signin?state=H4QycE9OpFgqkrw"
+ },
+ "chegg": {
+  "url": "https://www.chegg.com/my/account",
+  "result": "403 https://www.chegg.com/my/account"
+ },
+ "quizlet": {
+  "url": "https://quizlet.com/settings",
+  "result": "403 https://quizlet.com/settings"
+ },
+ "mathworks": {
+  "url": "https://www.mathworks.com/mwaccount/",
+  "result": "403 https://www.mathworks.com/mwaccount/"
+ },
+ "figma": {
+  "url": "https://help.figma.com/hc/en-us/articles/360039821894",
+  "result": "404 https://help.figma.com/hc/en-us/articles/360039821894"
+ },
+ "jetbrains": {
+  "url": "https://account.jetbrains.com/profile-details",
+  "result": "200 https://account.jetbrains.com/login?authSessionId=213d86d6-c8f0-4b82-bb2d-fd61860e77c6"
+ },
+ "hulu": {
+  "url": "https://secure.hulu.com/account",
+  "result": "200 https://auth.hulu.com/web/login?next=%2F%2Fsecure.hulu.com%2Faccount"
+ },
+ "linkedin": {
+  "url": "https://www.linkedin.com/mypreferences/d/manage-email-addresses",
+  "result": "200 https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fmypreferences%2Fd%2Fmanage-email-addresses"
+ },
+ "handshake": {
+  "url": "https://support.joinhandshake.com/hc/en-us",
+  "result": "403 https://support.joinhandshake.com/hc/en-us"
+ },
+ "indeed": {
+  "url": "https://secure.indeed.com/settings/account",
+  "result": "403 https://secure.indeed.com/settings/account"
+ },
+ "google": {
+  "url": "https://myaccount.google.com/email",
+  "result": "200 https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/email&followup=https://myaccount.google.com/email&osid=1&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1558683347:1793240970772677"
+ },
+ "pearson": {
+  "url": "https://www.pearson.com/en-us/support.html",
+  "result": "200 https://www.pearson.com/en-us/support.html"
+ },
+ "mheducation": {
+  "url": "https://www.mheducation.com/",
+  "result": "200 https://www.mheducation.com/"
+ },
+ "cengage": {
+  "url": "https://account.cengage.com/",
+  "result": "200 https://account.cengage.com/login"
+ },
+ "zoom": {
+  "url": "https://zoom.us/profile",
+  "result": "200 https://zoom.us/signin"
+ },
+ "slack": {
+  "url": "https://slack.com/account/settings",
+  "result": "403 https://slack.com/account/settings"
+ },
+ "dropbox": {
+  "url": "https://www.dropbox.com/account",
+  "result": "200 https://www.dropbox.com/login?cont=%2Faccount"
+ },
+ "duolingo": {
+  "url": "https://www.duolingo.com/settings/account",
+  "result": "200 https://www.duolingo.com/settings/account"
+ },
+ "openai": {
+  "url": "https://help.openai.com/",
+  "result": "403 https://help.openai.com/"
+ },
+ "groupme": {
+  "url": "https://web.groupme.com/",
+  "result": "200 https://web.groupme.com/"
+ },
+ "discord": {
+  "url": "https://support.discord.com/hc/en-us/articles/225999527",
+  "result": "403 https://support.discord.com/hc/en-us/articles/225999527"
+ },
+ "instagram": {
+  "url": "https://accountscenter.instagram.com/personal_info/contact_points/",
+  "result": "200 https://www.instagram.com/accounts/login/?next=https%3A%2F%2Faccountscenter.instagram.com%2Fpersonal_info%2Fcontact_points%2F%3F__coig_login%3D1"
+ },
+ "facebook": {
+  "url": "https://accountscenter.facebook.com/personal_info/contact_points/",
+  "result": "400 https://accountscenter.facebook.com/personal_info/contact_points/"
+ },
+ "tiktok": {
+  "url": "https://support.tiktok.com/en/account-and-privacy/account-information/change-email",
+  "result": "200 https://support.tiktok.com/en/account-and-privacy/account-information/change-email"
+ },
+ "snapchat": {
+  "url": "https://accounts.snapchat.com/",
+  "result": "200 https://accounts.snapchat.com/v2/login"
+ },
+ "x": {
+  "url": "https://x.com/settings/email",
+  "result": "200 https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fsettings%2Femail&mode=login"
+ },
+ "reddit": {
+  "url": "https://www.reddit.com/settings/account",
+  "result": "200 https://www.reddit.com/settings/account"
+ },
+ "pinterest": {
+  "url": "https://www.pinterest.com/settings/account-settings",
+  "result": "200 https://www.pinterest.com/"
+ },
+ "uber": {
+  "url": "https://account.uber.com/",
+  "result": "200 https://auth.uber.com/v2/?breeze_init_req_id=c0e3c9ab-7dfd-4b37-910c-a179e16623f8&breeze_local_zone=dca52&next_url=https%3A%2F%2Faccount.uber.com%2F&sm_flow_id=5x9CfLgD&state=qOtCfxs0gnPfaiJ5mqASo_7SjcrcBLYwz--oSATUyK8%3D"
+ },
+ "lyft": {
+  "url": "https://www.lyft.com/",
+  "result": "200 https://www.lyft.com/"
+ },
+ "doordash": {
+  "url": "https://www.doordash.com/consumer/edit_profile/",
+  "result": "200 https://identity.doordash.com/auth?client_id=1666519390426295040&intl=en-US&layout=consumer_web&prompt=none&redirect_uri=https%3A%2F%2Fwww.doordash.com%2Fpost-login%2F&response_type=code&scope=%2A&state=%2Fconsumer%2Fedit_profile%2F%7C%7C443655b9-62e0-48f0-b992-b9cb16a89bb8"
+ },
+ "grubhub": {
+  "url": "https://www.grubhub.com/account/profile",
+  "result": "200 https://www.grubhub.com/account/profile"
+ },
+ "starbucks": {
+  "url": "https://www.starbucks.com/account/personal",
+  "result": "200 https://www.starbucks.com/account/personal"
+ },
+ "netflix": {
+  "url": "https://www.netflix.com/account",
+  "result": "200 https://www.netflix.com/login?nextpage=https%3A%2F%2Fwww.netflix.com%2Faccount"
+ },
+ "disneyplus": {
+  "url": "https://www.disneyplus.com/account",
+  "result": "200 https://www.disneyplus.com/commerce/account"
+ },
+ "steam": {
+  "url": "https://store.steampowered.com/account/",
+  "result": "200 https://store.steampowered.com/login/?redir=account%2F&redir_ssl=1"
+ },
+ "epic": {
+  "url": "https://www.epicgames.com/account/personal",
+  "result": "403 https://www.epicgames.com/account/personal"
+ },
+ "playstation": {
+  "url": "https://id.sonyentertainmentnetwork.com/",
+  "result": "404 https://id.sonyentertainmentnetwork.com/"
+ },
+ "ticketmaster": {
+  "url": "https://my.ticketmaster.com/settings",
+  "result": "401 https://auth.ticketmaster.com/as/authorization.oauth2?client_id=8bf7204a7e97.web.ticketmaster.us&response_type=code&scope=openid+profile+phone+email+tm&redirect_uri=https://identity.ticketmaster.com/exchange&visualPresets=tm&lang=en-us&placementId=myAccount&showHeader=true&hideLeftPanel=false&integratorId=prd283.myAccount&intSiteToken=tm-us&TMUO=east_h21FkPHYDYwXBXfLy+vo84LTcqHdXr/oVuvU2npguWE=&deviceId=avZbFAEY6EFHOUNCREA5R0NCOUaDb%2FH7kJgDOg&disableAutoOptIn=false"
+ },
+ "stubhub": {
+  "url": "https://www.stubhub.com/my/profile/",
+  "result": "404 https://www.stubhub.com/my/profile/"
+ },
+ "seatgeek": {
+  "url": "https://seatgeek.com/account",
+  "result": "403 https://seatgeek.com/account"
+ },
+ "airbnb": {
+  "url": "https://www.airbnb.com/account-settings/personal-info",
+  "result": "200 https://www.airbnb.com/login?redirect_url=%2Faccount-settings%2Fpersonal-info"
+ },
+ "southwest": {
+  "url": "https://www.southwest.com/myaccount/",
+  "result": "404 https://www.southwest.com/myaccount/"
+ },
+ "delta": {
+  "url": "https://www.delta.com/myprofile/personal-details",
+  "result": "200 https://www.delta.com/my-profile/personal-details"
+ },
+ "american": {
+  "url": "https://www.aa.com/",
+  "result": "403 https://www.aa.com/"
+ },
+ "united": {
+  "url": "https://www.united.com/en/us/myunited/profile",
+  "result": "000 https://www.united.com/en/us/myunited/profile"
+ },
+ "spirit": {
+  "url": "https://www.spirit.com/",
+  "result": "000 https://www.spirit.com/"
+ },
+ "expedia": {
+  "url": "https://www.expedia.com/user/account",
+  "result": "429 https://www.expedia.com/user/account"
+ },
+ "walmart": {
+  "url": "https://www.walmart.com/account/profile",
+  "result": "200 https://www.walmart.com/blocked?url=L2FjY291bnQvcHJvZmlsZQ==&uuid=93f57668-d340-11f1-b3ed-5a68b3423035&vid=&g=b"
+ },
+ "target": {
+  "url": "https://www.target.com/account",
+  "result": "200 https://www.target.com/account"
+ },
+ "ebay": {
+  "url": "https://accountsettings.ebay.com/profile",
+  "result": "403 https://signin.ebay.com/ws/eBayISAPI.dll?SignIn&UsingSSL=1&siteid=0&co_partnerId=2&ru=https%3A%2F%2Faccountsettings.ebay.com%2Fprofile&pp=pass&i1=0&pageType=2566091&sgfl=sm&smuid=940550a0-d340-11f1-b4c1-c5c1e640df83"
+ },
+ "shein": {
+  "url": "https://us.shein.com/user/account_setting",
+  "result": "200 https://us.shein.com/user/auth/login?redirection=%2Fuser%2Faccount_setting"
+ }
+}

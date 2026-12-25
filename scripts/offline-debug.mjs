@@ -1,0 +1,16 @@
+import { chromium } from 'playwright';
+const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const ctx = await browser.newContext();
+const page = await ctx.newPage();
+page.on('console', (m) => console.log('console', m.type(), m.text()));
+page.on('requestfailed', (r) => console.log('failed', r.url(), r.failure()?.errorText, r.serviceWorker() ? 'fromSW' : ''));
+await page.goto('http://localhost:3300/');
+await page.evaluate(async () => { await navigator.serviceWorker.ready; });
+await page.waitForTimeout(500);
+console.log('controller', await page.evaluate(() => !!navigator.serviceWorker.controller));
+console.log(await page.evaluate(async () => { const k = await caches.keys(); const c = await caches.open(k[0]); return (await c.keys()).map(r=>r.url); }));
+await ctx.setOffline(true);
+await page.reload().catch(e=>console.log('reload err', String(e)));
+await page.waitForTimeout(1500);
+console.log('brand', await page.locator('.brand').count());
+await browser.close();

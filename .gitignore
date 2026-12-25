@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+*.tsbuildinfo
+
+# secrets and local env (never commit)
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+*.pem
+*.key
+*.p12
+*.jwt
+*-creds*
+*credentials*
+
+# research scrapes and screenshots stay local
+research/
+shots/
+
+# misc
+.DS_Store
+*.log
+.wrangler/

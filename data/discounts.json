@@ -1,0 +1,77 @@
+{
+  "lastReviewed": "2026-10-28",
+  "items": [
+    {
+      "id": "spotify",
+      "name": "Spotify Premium Student",
+      "whatHappens": "Renew and re-verify every 12 months, for up to 4 years. If you don't renew, Premium automatically continues at full price. Spotify emails about 4 weeks before it expires.",
+      "whenLabel": "At your next 12-month renewal after you graduate",
+      "reminderOffsetDays": -14,
+      "reminderTitle": "Check Spotify Student: it goes to full price at your next renewal",
+      "decide": "Keep paying full price, switch to a Duo or Family plan, or cancel.",
+      "sourceUrl": "https://support.spotify.com/us/article/renew-student-discount/"
+    },
+    {
+      "id": "prime",
+      "name": "Amazon Prime Student (now “Prime for Young Adults”)",
+      "whatHappens": "Amazon moves you to regular Prime automatically, monthly or annual to match your current plan. The timing is based on the graduation date you gave when you joined, and Amazon emails several weeks before.",
+      "whenLabel": "Around the graduation date you gave Amazon",
+      "reminderOffsetDays": -21,
+      "reminderTitle": "Prime Student is about to become full-price Prime",
+      "decide": "Keep regular Prime, or turn off auto-renew.",
+      "sourceUrl": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G565PDQKZVGNRVZS"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube Premium / YouTube Music student",
+      "whatHappens": "Student membership lasts up to 4 years, and you must re-verify with SheerID every year. Once you're no longer eligible, the discount ends.",
+      "whenLabel": "At your next yearly re-verification",
+      "reminderOffsetDays": -14,
+      "reminderTitle": "YouTube Premium student: re-verification will fail after graduation",
+      "decide": "Move to an individual or family plan, or cancel.",
+      "sourceUrl": "https://support.google.com/youtubemusic/answer/9158808"
+    },
+    {
+      "id": "applemusic",
+      "name": "Apple Music Student",
+      "whatHappens": "Up to 48 months, re-verified once a year. When you're no longer a student, it automatically renews as an individual subscription at the regular price.",
+      "whenLabel": "At your next yearly re-verification",
+      "reminderOffsetDays": -14,
+      "reminderTitle": "Apple Music Student becomes Individual after graduation",
+      "decide": "Keep Individual, switch to Family or Apple One, or cancel.",
+      "sourceUrl": "https://support.apple.com/en-us/106008"
+    },
+    {
+      "id": "adobe",
+      "name": "Adobe Creative Cloud (student pricing)",
+      "whatHappens": "The US student plan's intro price lasts one year, then renews at the standard student rate ($39.99/mo as of Adobe's page). Adobe's FAQ (Belgium edition) says graduates keep education pricing for one more year, then move to regular pricing at the next renewal. The US terms may differ. LSU's school license is separate and ends with eligibility.",
+      "whenLabel": "Your next contract renewal after graduation",
+      "reminderOffsetDays": 0,
+      "reminderTitle": "Download Adobe cloud files, then decide on Adobe pricing",
+      "decide": "Download cloud files first, then pick a plan or cancel.",
+      "sourceUrl": "https://helpx.adobe.com/creative-cloud/policy-pricing/changes-to-individual-plan.html",
+      "extraSourceUrl": "https://helpx.adobe.com/be_en/x-productkb/policy-pricing/education-faq.html"
+    },
+    {
+      "id": "m365",
+      "name": "Microsoft 365 (school license and student pricing)",
+      "whatHappens": "Your school's free Office license ends when the school removes it (LSU says “may no longer be available” once you're not enrolled). Microsoft 365 Personal student pricing requires current enrollment, verified within the past year, or the price goes to full.",
+      "whenLabel": "Graduation day (school license)",
+      "reminderOffsetDays": -7,
+      "reminderTitle": "School Office license ends: save files and pick an Office option",
+      "decide": "Use free Office on the web with a personal Microsoft account, buy Microsoft 365, or switch to Google Docs.",
+      "sourceUrl": "https://www.microsoft.com/en-us/microsoft-365/college-student-pricing",
+      "extraSourceUrl": "https://www.grok.lsu.edu/Article.aspx?articleid=18045"
+    },
+    {
+      "id": "github",
+      "name": "GitHub Education (Student Developer Pack, Copilot)",
+      "whatHappens": "Benefits end when you're no longer an eligible student. GitHub says Copilot student access is re-checked periodically, and expired partner offers generally can't be renewed.",
+      "whenLabel": "When your student status lapses",
+      "reminderOffsetDays": -14,
+      "reminderTitle": "GitHub Student Pack and Copilot will end: switch email and plans",
+      "decide": "Set a personal primary email on GitHub and choose paid plans for anything you need.",
+      "sourceUrl": "https://docs.github.com/en/education/about-github-education/github-education-for-students/solving-problems-with-your-github-education-access"
+    }
+  ]
+}

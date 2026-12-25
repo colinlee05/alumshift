@@ -1,0 +1,1114 @@
+{
+ "version": 1,
+ "lastReviewed": "2026-10-28",
+ "cues": {
+  "signup": [
+   "welcome to",
+   "welcome,",
+   "thanks for signing up",
+   "thank you for signing up",
+   "thanks for joining",
+   "your new account",
+   "account created",
+   "account has been created",
+   "get started with",
+   "activate your account",
+   "you're in",
+   "you’re in"
+  ],
+  "verify": [
+   "verify your email",
+   "verify your e-mail",
+   "confirm your email",
+   "confirm your e-mail",
+   "confirm your account",
+   "verification code",
+   "verify your account",
+   "email verification",
+   "confirm your registration",
+   "one-time code",
+   "security code",
+   "your code is"
+  ],
+  "password": [
+   "reset your password",
+   "password reset",
+   "password change",
+   "password was changed",
+   "forgot your password",
+   "new sign-in",
+   "new login",
+   "sign-in attempt",
+   "login attempt"
+  ],
+  "receipt": [
+   "receipt",
+   "your order",
+   "order confirmation",
+   "payment received",
+   "your payment",
+   "invoice",
+   "subscription",
+   "renewal",
+   "your trial",
+   "membership",
+   "billing"
+  ],
+  "student": [
+   "student",
+   "unidays",
+   "sheerid",
+   "verified as a student",
+   "student discount",
+   "re-verify",
+   "reverify",
+   "graduat"
+  ]
+ },
+ "services": [
+  {
+   "id": "venmo",
+   "name": "Venmo",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "venmo.com"
+   ],
+   "changeEmailUrl": "https://account.venmo.com/settings/profile",
+   "howTo": "Settings > Profile > Email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "cashapp",
+   "name": "Cash App",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "cash.app",
+    "squarecash.com"
+   ],
+   "changeEmailUrl": "https://cash.app/help/us/en-us/3127-update-email-or-phone-number",
+   "howTo": "In the app: Profile > Personal > add a new email, then remove the old one.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "paypal",
+   "name": "PayPal",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "paypal.com"
+   ],
+   "changeEmailUrl": "https://www.paypal.com/myaccount/settings/",
+   "howTo": "Settings > Account > Email > add new, make it primary.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "zelle",
+   "name": "Zelle",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "zellepay.com"
+   ],
+   "changeEmailUrl": "https://www.zellepay.com/support",
+   "howTo": "Zelle is usually set up through your bank. Update the email in your bank's Zelle settings.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "chase",
+   "name": "Chase",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "chase.com"
+   ],
+   "changeEmailUrl": "https://www.chase.com/",
+   "howTo": "Sign in > Profile & settings > Personal details > Email.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "bofa",
+   "name": "Bank of America",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "bankofamerica.com",
+    "ealerts.bankofamerica.com"
+   ],
+   "changeEmailUrl": "https://www.bankofamerica.com/",
+   "howTo": "Sign in > Profile & Settings > Contact information.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "wellsfargo",
+   "name": "Wells Fargo",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "wellsfargo.com"
+   ],
+   "changeEmailUrl": "https://www.wellsfargo.com/",
+   "howTo": "Sign in > Security and Profile > Contact information.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "capitalone",
+   "name": "Capital One",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "capitalone.com",
+    "notification.capitalone.com"
+   ],
+   "changeEmailUrl": "https://www.capitalone.com/",
+   "howTo": "Sign in > Profile > Email.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "discover",
+   "name": "Discover",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "discover.com",
+    "service.discover.com"
+   ],
+   "changeEmailUrl": "https://www.discover.com/",
+   "howTo": "Sign in > Profile > Email address.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "amex",
+   "name": "American Express",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "americanexpress.com",
+    "aexp.com",
+    "welcome.americanexpress.com"
+   ],
+   "changeEmailUrl": "https://www.americanexpress.com/",
+   "howTo": "Sign in > Account Services > Profile & Preferences.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "citi",
+   "name": "Citi",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "citi.com",
+    "citibank.com"
+   ],
+   "changeEmailUrl": "https://www.citi.com/",
+   "howTo": "Sign in > Profile > Contact information.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "campusfederal",
+   "name": "Campus Federal Credit Union",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "campusfederal.org"
+   ],
+   "changeEmailUrl": "https://www.campusfederal.org/",
+   "howTo": "Sign in to online banking > Settings > Contact info.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "navyfederal",
+   "name": "Navy Federal Credit Union",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "navyfederal.org"
+   ],
+   "changeEmailUrl": "https://www.navyfederal.org/",
+   "howTo": "Sign in > Profile > Contact information.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "robinhood",
+   "name": "Robinhood",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "robinhood.com"
+   ],
+   "changeEmailUrl": "https://robinhood.com/account/settings",
+   "howTo": "Account > Settings > Personal information > Email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "studentaid",
+   "name": "Federal Student Aid (StudentAid.gov)",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "studentaid.gov",
+    "ed.gov"
+   ],
+   "changeEmailUrl": "https://studentaid.gov/settings",
+   "howTo": "Sign in > Settings > Profile > Email. Your loan servicer has its own account too.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "salliemae",
+   "name": "Sallie Mae",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "salliemae.com"
+   ],
+   "changeEmailUrl": "https://www.salliemae.com/",
+   "howTo": "Sign in > Profile > Contact information.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "nelnet",
+   "name": "Nelnet",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "nelnet.com",
+    "nelnet.net"
+   ],
+   "changeEmailUrl": "https://nelnet.studentaid.gov/",
+   "howTo": "Sign in > Profile > Email.",
+   "linkCheck": "not-checked-site-blocks-bots"
+  },
+  {
+   "id": "mohela",
+   "name": "MOHELA",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "mohela.com"
+   ],
+   "changeEmailUrl": "https://mohela.studentaid.gov/",
+   "howTo": "Sign in > Profile > Email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "creditkarma",
+   "name": "Credit Karma",
+   "category": "Money",
+   "priority": "money",
+   "domains": [
+    "creditkarma.com"
+   ],
+   "changeEmailUrl": "https://www.creditkarma.com/",
+   "howTo": "Profile & settings > Email.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "spotify",
+   "name": "Spotify",
+   "category": "Music & video",
+   "priority": "student",
+   "domains": [
+    "spotify.com"
+   ],
+   "changeEmailUrl": "https://www.spotify.com/account/profile/",
+   "howTo": "Account > Edit profile > Email. Premium Student is verified separately (SheerID).",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "amazon",
+   "name": "Amazon (Prime Student)",
+   "category": "Shopping",
+   "priority": "student",
+   "domains": [
+    "amazon.com",
+    "amazon.ca"
+   ],
+   "changeEmailUrl": "https://www.amazon.com/ax/account/manage",
+   "howTo": "Your Account > Login & security > Email > Edit. Also check Prime Student's graduation date.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "apple",
+   "name": "Apple Account (Apple Music Student)",
+   "category": "Tech",
+   "priority": "student",
+   "domains": [
+    "apple.com",
+    "email.apple.com",
+    "id.apple.com",
+    "insideapple.apple.com"
+   ],
+   "changeEmailUrl": "https://account.apple.com/",
+   "howTo": "Sign-In and Security > Email & Phone Numbers. If an @lsu.edu address is your Apple Account ID, change it.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "github",
+   "name": "GitHub (Student Developer Pack)",
+   "category": "Tech",
+   "priority": "student",
+   "domains": [
+    "github.com"
+   ],
+   "changeEmailUrl": "https://github.com/settings/emails",
+   "howTo": "Settings > Emails > add a personal email, verify it, set it as primary.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "unidays",
+   "name": "UNiDAYS",
+   "category": "Student discounts",
+   "priority": "student",
+   "domains": [
+    "myunidays.com",
+    "unidays.com"
+   ],
+   "changeEmailUrl": "https://www.myunidays.com/US/en-US",
+   "howTo": "Account settings > Email.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "sheerid",
+   "name": "SheerID verifications",
+   "category": "Student discounts",
+   "priority": "student",
+   "domains": [
+    "sheerid.com"
+   ],
+   "changeEmailUrl": "https://www.sheerid.com/shoppers/",
+   "howTo": "SheerID doesn't keep a login. These emails show which brands verified you as a student (often Spotify, YouTube, Amazon).",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "youtube",
+   "name": "YouTube / YouTube Premium Student",
+   "category": "Music & video",
+   "priority": "student",
+   "domains": [
+    "youtube.com"
+   ],
+   "changeEmailUrl": "https://myaccount.google.com/email",
+   "howTo": "YouTube uses your Google Account. Change the Google Account email, or move to a personal Google Account.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "adobe",
+   "name": "Adobe",
+   "category": "Creative",
+   "priority": "student",
+   "domains": [
+    "adobe.com",
+    "mail.adobe.com",
+    "email.adobe.com"
+   ],
+   "changeEmailUrl": "https://account.adobe.com/profile",
+   "howTo": "account.adobe.com > Profile > Email. Download Adobe cloud files first.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "microsoft",
+   "name": "Microsoft account / Microsoft 365",
+   "category": "Tech",
+   "priority": "student",
+   "domains": [
+    "microsoft.com",
+    "email.microsoft.com",
+    "accountprotection.microsoft.com",
+    "microsoftonline.com"
+   ],
+   "changeEmailUrl": "https://account.microsoft.com/profile",
+   "howTo": "Personal Microsoft accounts: Your info > Edit account info. Your school account itself can't be moved.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "notion",
+   "name": "Notion",
+   "category": "Productivity",
+   "priority": "student",
+   "domains": [
+    "notion.so",
+    "mail.notion.so",
+    "makenotion.com",
+    "notion.com"
+   ],
+   "changeEmailUrl": "https://www.notion.com/help/account-settings",
+   "howTo": "Settings > My account > Email > Change email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "canva",
+   "name": "Canva",
+   "category": "Creative",
+   "priority": "student",
+   "domains": [
+    "canva.com",
+    "engage.canva.com"
+   ],
+   "changeEmailUrl": "https://www.canva.com/settings/your-account",
+   "howTo": "Settings > Your account > Email address.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "grammarly",
+   "name": "Grammarly",
+   "category": "Productivity",
+   "priority": "student",
+   "domains": [
+    "grammarly.com"
+   ],
+   "changeEmailUrl": "https://account.grammarly.com/",
+   "howTo": "Account > Profile > Email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "chegg",
+   "name": "Chegg",
+   "category": "School tools",
+   "priority": "student",
+   "domains": [
+    "chegg.com"
+   ],
+   "changeEmailUrl": "https://www.chegg.com/my/account",
+   "howTo": "My account > Profile > Email.",
+   "linkCheck": "not-checked-site-blocks-bots"
+  },
+  {
+   "id": "quizlet",
+   "name": "Quizlet",
+   "category": "School tools",
+   "priority": "student",
+   "domains": [
+    "quizlet.com"
+   ],
+   "changeEmailUrl": "https://quizlet.com/settings",
+   "howTo": "Settings > Account > Email.",
+   "linkCheck": "not-checked-site-blocks-bots"
+  },
+  {
+   "id": "mathworks",
+   "name": "MathWorks (MATLAB)",
+   "category": "School tools",
+   "priority": "student",
+   "domains": [
+    "mathworks.com"
+   ],
+   "changeEmailUrl": "https://www.mathworks.com/mwaccount/",
+   "howTo": "MathWorks account > Profile > Email. Your school MATLAB license ends, but the account can stay.",
+   "linkCheck": "not-checked-site-blocks-bots"
+  },
+  {
+   "id": "figma",
+   "name": "Figma (Education)",
+   "category": "Creative",
+   "priority": "student",
+   "domains": [
+    "figma.com"
+   ],
+   "changeEmailUrl": "https://www.figma.com/settings",
+   "howTo": "Settings > Account > Change email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "jetbrains",
+   "name": "JetBrains (Student License)",
+   "category": "Tech",
+   "priority": "student",
+   "domains": [
+    "jetbrains.com"
+   ],
+   "changeEmailUrl": "https://account.jetbrains.com/profile-details",
+   "howTo": "Profile > Email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "hulu",
+   "name": "Hulu",
+   "category": "Music & video",
+   "priority": "student",
+   "domains": [
+    "hulu.com",
+    "hulumail.com"
+   ],
+   "changeEmailUrl": "https://secure.hulu.com/account",
+   "howTo": "Account > Profile > Email. Spotify Student once bundled Hulu.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "linkedin",
+   "name": "LinkedIn",
+   "category": "Careers",
+   "priority": "normal",
+   "domains": [
+    "linkedin.com"
+   ],
+   "changeEmailUrl": "https://www.linkedin.com/mypreferences/d/manage-email-addresses",
+   "howTo": "Settings > Sign in & security > Email addresses.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "handshake",
+   "name": "Handshake",
+   "category": "Careers",
+   "priority": "normal",
+   "domains": [
+    "joinhandshake.com",
+    "mail.joinhandshake.com"
+   ],
+   "changeEmailUrl": "https://app.joinhandshake.com/",
+   "howTo": "Account settings > Email. Handshake can keep alumni accounts; add a personal email.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "indeed",
+   "name": "Indeed",
+   "category": "Careers",
+   "priority": "normal",
+   "domains": [
+    "indeed.com"
+   ],
+   "changeEmailUrl": "https://secure.indeed.com/settings/account",
+   "howTo": "Account settings > Email.",
+   "linkCheck": "not-checked-site-blocks-bots"
+  },
+  {
+   "id": "google",
+   "name": "Google Account",
+   "category": "Tech",
+   "priority": "normal",
+   "domains": [
+    "google.com",
+    "accounts.google.com"
+   ],
+   "changeEmailUrl": "https://myaccount.google.com/email",
+   "howTo": "Personal info > Email. Accounts created with a school email can change the address.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "pearson",
+   "name": "Pearson (Mastering / MyLab)",
+   "category": "School tools",
+   "priority": "normal",
+   "domains": [
+    "pearson.com",
+    "pearsoned.com"
+   ],
+   "changeEmailUrl": "https://www.pearson.com/en-us/support.html",
+   "howTo": "Pearson account > Account settings > Email.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "mheducation",
+   "name": "McGraw Hill (Connect)",
+   "category": "School tools",
+   "priority": "normal",
+   "domains": [
+    "mheducation.com",
+    "mcgraw-hill.com"
+   ],
+   "changeEmailUrl": "https://www.mheducation.com/",
+   "howTo": "Account > Profile > Email.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "cengage",
+   "name": "Cengage",
+   "category": "School tools",
+   "priority": "normal",
+   "domains": [
+    "cengage.com"
+   ],
+   "changeEmailUrl": "https://account.cengage.com/",
+   "howTo": "Account > Profile > Email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "zoom",
+   "name": "Zoom",
+   "category": "Productivity",
+   "priority": "normal",
+   "domains": [
+    "zoom.us",
+    "zoom.com"
+   ],
+   "changeEmailUrl": "https://zoom.us/profile",
+   "howTo": "Profile > Sign-In Email > Edit. School-managed Zoom accounts may not allow it.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "slack",
+   "name": "Slack",
+   "category": "Productivity",
+   "priority": "normal",
+   "domains": [
+    "slack.com",
+    "slackhq.com"
+   ],
+   "changeEmailUrl": "https://slack.com/account/settings",
+   "howTo": "Account settings > Email address.",
+   "linkCheck": "not-checked-site-blocks-bots"
+  },
+  {
+   "id": "dropbox",
+   "name": "Dropbox",
+   "category": "Productivity",
+   "priority": "normal",
+   "domains": [
+    "dropbox.com",
+    "dropboxmail.com"
+   ],
+   "changeEmailUrl": "https://www.dropbox.com/account",
+   "howTo": "Settings > General > Personal email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "duolingo",
+   "name": "Duolingo",
+   "category": "Productivity",
+   "priority": "normal",
+   "domains": [
+    "duolingo.com"
+   ],
+   "changeEmailUrl": "https://www.duolingo.com/settings/account",
+   "howTo": "Settings > Profile > Email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "openai",
+   "name": "ChatGPT / OpenAI",
+   "category": "Tech",
+   "priority": "normal",
+   "domains": [
+    "openai.com",
+    "tm.openai.com",
+    "email.openai.com"
+   ],
+   "changeEmailUrl": "https://help.openai.com/",
+   "howTo": "Settings > Account. Changing the email may not be possible for every account. Check OpenAI's help center.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "groupme",
+   "name": "GroupMe",
+   "category": "Social",
+   "priority": "normal",
+   "domains": [
+    "groupme.com"
+   ],
+   "changeEmailUrl": "https://web.groupme.com/",
+   "howTo": "Profile > Edit > Email.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "discord",
+   "name": "Discord",
+   "category": "Social",
+   "priority": "normal",
+   "domains": [
+    "discord.com",
+    "discordapp.com"
+   ],
+   "changeEmailUrl": "https://support.discord.com/hc/en-us/articles/225999527",
+   "howTo": "User Settings > My Account > Email > Edit.",
+   "linkCheck": "not-checked-site-blocks-bots"
+  },
+  {
+   "id": "instagram",
+   "name": "Instagram",
+   "category": "Social",
+   "priority": "normal",
+   "domains": [
+    "instagram.com",
+    "mail.instagram.com"
+   ],
+   "changeEmailUrl": "https://accountscenter.instagram.com/personal_info/contact_points/",
+   "howTo": "Accounts Center > Personal details > Contact info.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "facebook",
+   "name": "Facebook",
+   "category": "Social",
+   "priority": "normal",
+   "domains": [
+    "facebookmail.com",
+    "facebook.com"
+   ],
+   "changeEmailUrl": "https://accountscenter.facebook.com/personal_info/contact_points/",
+   "howTo": "Accounts Center > Personal details > Contact info.",
+   "linkCheck": "not-checked-site-blocks-bots"
+  },
+  {
+   "id": "tiktok",
+   "name": "TikTok",
+   "category": "Social",
+   "priority": "normal",
+   "domains": [
+    "tiktok.com",
+    "account.tiktok.com"
+   ],
+   "changeEmailUrl": "https://support.tiktok.com/en/account-and-privacy/account-information/change-email",
+   "howTo": "Profile > Settings > Account > Account information > Email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "snapchat",
+   "name": "Snapchat",
+   "category": "Social",
+   "priority": "normal",
+   "domains": [
+    "snapchat.com"
+   ],
+   "changeEmailUrl": "https://accounts.snapchat.com/",
+   "howTo": "accounts.snapchat.com or in-app Settings > Email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "x",
+   "name": "X (Twitter)",
+   "category": "Social",
+   "priority": "normal",
+   "domains": [
+    "x.com",
+    "twitter.com"
+   ],
+   "changeEmailUrl": "https://x.com/settings/email",
+   "howTo": "Settings > Your account > Account information > Email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "reddit",
+   "name": "Reddit",
+   "category": "Social",
+   "priority": "normal",
+   "domains": [
+    "reddit.com",
+    "redditmail.com"
+   ],
+   "changeEmailUrl": "https://www.reddit.com/settings/account",
+   "howTo": "Settings > Account > Email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "pinterest",
+   "name": "Pinterest",
+   "category": "Social",
+   "priority": "normal",
+   "domains": [
+    "pinterest.com"
+   ],
+   "changeEmailUrl": "https://www.pinterest.com/settings/account-settings",
+   "howTo": "Settings > Account management > Email.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "uber",
+   "name": "Uber / Uber Eats",
+   "category": "Rides & food",
+   "priority": "normal",
+   "domains": [
+    "uber.com"
+   ],
+   "changeEmailUrl": "https://account.uber.com/",
+   "howTo": "Manage account > Personal info > Email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "lyft",
+   "name": "Lyft",
+   "category": "Rides & food",
+   "priority": "normal",
+   "domains": [
+    "lyft.com",
+    "lyftmail.com"
+   ],
+   "changeEmailUrl": "https://www.lyft.com/",
+   "howTo": "In the app: Menu > Profile > Email.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "doordash",
+   "name": "DoorDash",
+   "category": "Rides & food",
+   "priority": "normal",
+   "domains": [
+    "doordash.com"
+   ],
+   "changeEmailUrl": "https://www.doordash.com/consumer/edit_profile/",
+   "howTo": "Account > Profile > Email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "grubhub",
+   "name": "Grubhub",
+   "category": "Rides & food",
+   "priority": "normal",
+   "domains": [
+    "grubhub.com"
+   ],
+   "changeEmailUrl": "https://www.grubhub.com/account/profile",
+   "howTo": "Account > Profile > Email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "starbucks",
+   "name": "Starbucks",
+   "category": "Rides & food",
+   "priority": "normal",
+   "domains": [
+    "starbucks.com",
+    "e.starbucks.com"
+   ],
+   "changeEmailUrl": "https://www.starbucks.com/account/personal",
+   "howTo": "Account > Personal info > Email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "netflix",
+   "name": "Netflix",
+   "category": "Music & video",
+   "priority": "normal",
+   "domains": [
+    "netflix.com",
+    "mailer.netflix.com"
+   ],
+   "changeEmailUrl": "https://www.netflix.com/account",
+   "howTo": "Account > Membership > Change account email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "disneyplus",
+   "name": "Disney+",
+   "category": "Music & video",
+   "priority": "normal",
+   "domains": [
+    "disneyplus.com",
+    "mail.disneyplus.com"
+   ],
+   "changeEmailUrl": "https://www.disneyplus.com/account",
+   "howTo": "Account > Change email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "steam",
+   "name": "Steam",
+   "category": "Gaming",
+   "priority": "normal",
+   "domains": [
+    "steampowered.com",
+    "steamcommunity.com"
+   ],
+   "changeEmailUrl": "https://store.steampowered.com/account/",
+   "howTo": "Account details > Contact info > Change email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "epic",
+   "name": "Epic Games",
+   "category": "Gaming",
+   "priority": "normal",
+   "domains": [
+    "epicgames.com",
+    "accts.epicgames.com"
+   ],
+   "changeEmailUrl": "https://www.epicgames.com/account/personal",
+   "howTo": "Account > Account settings > Email.",
+   "linkCheck": "not-checked-site-blocks-bots"
+  },
+  {
+   "id": "playstation",
+   "name": "PlayStation Network",
+   "category": "Gaming",
+   "priority": "normal",
+   "domains": [
+    "playstation.com",
+    "sonyentertainmentnetwork.com"
+   ],
+   "changeEmailUrl": "https://www.playstation.com/en-us/support/account/",
+   "howTo": "Account management > Sign-in ID (email).",
+   "linkCheck": "not-checked-site-blocks-bots"
+  },
+  {
+   "id": "ticketmaster",
+   "name": "Ticketmaster",
+   "category": "Tickets & travel",
+   "priority": "normal",
+   "domains": [
+    "ticketmaster.com",
+    "livenation.com",
+    "email.ticketmaster.com"
+   ],
+   "changeEmailUrl": "https://my.ticketmaster.com/settings",
+   "howTo": "My account > Profile > Email.",
+   "linkCheck": "not-checked-site-blocks-bots"
+  },
+  {
+   "id": "stubhub",
+   "name": "StubHub",
+   "category": "Tickets & travel",
+   "priority": "normal",
+   "domains": [
+    "stubhub.com"
+   ],
+   "changeEmailUrl": "https://www.stubhub.com/",
+   "howTo": "My Hub > Profile > Email.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "seatgeek",
+   "name": "SeatGeek",
+   "category": "Tickets & travel",
+   "priority": "normal",
+   "domains": [
+    "seatgeek.com"
+   ],
+   "changeEmailUrl": "https://seatgeek.com/account",
+   "howTo": "Account > Email.",
+   "linkCheck": "not-checked-site-blocks-bots"
+  },
+  {
+   "id": "airbnb",
+   "name": "Airbnb",
+   "category": "Tickets & travel",
+   "priority": "normal",
+   "domains": [
+    "airbnb.com"
+   ],
+   "changeEmailUrl": "https://www.airbnb.com/account-settings/personal-info",
+   "howTo": "Account > Personal info > Email address.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "southwest",
+   "name": "Southwest Airlines",
+   "category": "Tickets & travel",
+   "priority": "normal",
+   "domains": [
+    "southwest.com",
+    "luv.southwest.com",
+    "ifly.southwest.com"
+   ],
+   "changeEmailUrl": "https://www.southwest.com/loyalty/myaccount/",
+   "howTo": "My Account > Personal information > Email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "delta",
+   "name": "Delta Air Lines",
+   "category": "Tickets & travel",
+   "priority": "normal",
+   "domains": [
+    "delta.com",
+    "t.delta.com",
+    "e.delta.com"
+   ],
+   "changeEmailUrl": "https://www.delta.com/myprofile/personal-details",
+   "howTo": "Profile > Contact info > Email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "american",
+   "name": "American Airlines",
+   "category": "Tickets & travel",
+   "priority": "normal",
+   "domains": [
+    "aa.com",
+    "info.email.aa.com",
+    "aadvantage.com"
+   ],
+   "changeEmailUrl": "https://www.aa.com/",
+   "howTo": "AAdvantage > Your account > Profile > Email.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "united",
+   "name": "United Airlines",
+   "category": "Tickets & travel",
+   "priority": "normal",
+   "domains": [
+    "united.com",
+    "news.united.com"
+   ],
+   "changeEmailUrl": "https://www.united.com/en/us/myunited/profile",
+   "howTo": "MileagePlus > Profile > Contact info.",
+   "linkCheck": "not-checked-site-blocks-bots"
+  },
+  {
+   "id": "spirit",
+   "name": "Spirit Airlines",
+   "category": "Tickets & travel",
+   "priority": "normal",
+   "domains": [
+    "spirit.com",
+    "fly.spirit.com",
+    "save.spirit.com"
+   ],
+   "changeEmailUrl": "https://www.spirit.com/",
+   "howTo": "Free Spirit account > Profile > Email.",
+   "linkCheck": "general-page"
+  },
+  {
+   "id": "expedia",
+   "name": "Expedia",
+   "category": "Tickets & travel",
+   "priority": "normal",
+   "domains": [
+    "expedia.com",
+    "expediamail.com"
+   ],
+   "changeEmailUrl": "https://www.expedia.com/user/account",
+   "howTo": "Account > Profile > Email.",
+   "linkCheck": "not-checked-site-blocks-bots"
+  },
+  {
+   "id": "walmart",
+   "name": "Walmart",
+   "category": "Shopping",
+   "priority": "normal",
+   "domains": [
+    "walmart.com"
+   ],
+   "changeEmailUrl": "https://www.walmart.com/account/profile",
+   "howTo": "Account > Personal info > Email.",
+   "linkCheck": "not-checked-site-blocks-bots"
+  },
+  {
+   "id": "target",
+   "name": "Target",
+   "category": "Shopping",
+   "priority": "normal",
+   "domains": [
+    "target.com",
+    "em.target.com"
+   ],
+   "changeEmailUrl": "https://www.target.com/account",
+   "howTo": "Account > Personal info > Email.",
+   "linkCheck": "reached"
+  },
+  {
+   "id": "ebay",
+   "name": "eBay",
+   "category": "Shopping",
+   "priority": "normal",
+   "domains": [
+    "ebay.com"
+   ],
+   "changeEmailUrl": "https://accountsettings.ebay.com/profile",
+   "howTo": "Account settings > Personal info > Email.",
+   "linkCheck": "not-checked-site-blocks-bots"
+  },
+  {
+   "id": "shein",
+   "name": "SHEIN",
+   "category": "Shopping",
+   "priority": "normal",
+   "domains": [
+    "shein.com",
+    "sheinemail.com"
+   ],
+   "changeEmailUrl": "https://us.shein.com/user/account_setting",
+   "howTo": "Account settings > Email.",
+   "linkCheck": "reached"
+  }
+ ]
+}

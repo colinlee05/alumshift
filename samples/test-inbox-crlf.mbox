@@ -1,0 +1,686 @@
+From 1700000000000000000@xxx Wed Aug 23 16:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Wed, 23 Aug 2023 16:00:00 GMT
+From: Spotify <no-reply@spotify.com>
+To: alex.student@lsu.edu
+Subject: Welcome to Spotify Premium Student
+Date: Wed, 23 Aug 2023 16:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Sat Aug 26 17:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Sat, 26 Aug 2023 17:00:00 GMT
+From: Amazon.com <auto-confirm@amazon.com>
+To: alex.student@lsu.edu
+Subject: Your Amazon.com order #112-000 has shipped
+Date: Sat, 26 Aug 2023 17:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Tue Aug 29 18:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Tue, 29 Aug 2023 18:00:00 GMT
+From: Apple <no_reply@email.apple.com>
+To: alex.student@lsu.edu
+Subject: Your receipt from Apple.
+Date: Tue, 29 Aug 2023 18:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Fri Sep 01 19:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Fri, 01 Sep 2023 19:00:00 GMT
+From: GitHub <noreply@github.com>
+To: alex.student@lsu.edu
+Subject: [GitHub] Please verify your email address.
+Date: Fri, 01 Sep 2023 19:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Mon Sep 04 20:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Mon, 04 Sep 2023 20:00:00 GMT
+From: Notion Team <team@mail.notion.so>
+To: alex.student@lsu.edu
+Subject: Welcome to Notion!
+Date: Mon, 04 Sep 2023 20:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Thu Sep 07 21:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Thu, 07 Sep 2023 21:00:00 GMT
+From: Canva <hello@engage.canva.com>
+To: alex.student@lsu.edu
+Subject: Verify your email for Canva for Education
+Date: Thu, 07 Sep 2023 21:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Sun Sep 10 22:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Sun, 10 Sep 2023 22:00:00 GMT
+From: LinkedIn <security-noreply@linkedin.com>
+To: alex.student@lsu.edu
+Subject: Here’s your verification code 123456
+Date: Sun, 10 Sep 2023 22:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Wed Sep 13 23:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Wed, 13 Sep 2023 23:00:00 GMT
+From: Handshake <noreply@mail.joinhandshake.com>
+To: alex.student@lsu.edu
+Subject: Welcome to Handshake, Alex
+Date: Wed, 13 Sep 2023 23:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Sun Sep 17 00:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Sun, 17 Sep 2023 00:00:00 GMT
+From: Venmo <venmo@venmo.com>
+To: alex.student@lsu.edu
+Subject: You paid Jordan $12.00
+Date: Sun, 17 Sep 2023 00:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Wed Sep 20 01:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Wed, 20 Sep 2023 01:00:00 GMT
+From: Cash App <cash@square.cash.app>
+To: alex.student@lsu.edu
+Subject: Confirm your email for Cash App
+Date: Wed, 20 Sep 2023 01:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Sat Sep 23 02:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Sat, 23 Sep 2023 02:00:00 GMT
+From: "service@paypal.com" <service@paypal.com>
+To: alex.student@lsu.edu
+Subject: Receipt for your payment to Example Store
+Date: Sat, 23 Sep 2023 02:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Tue Sep 26 03:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Tue, 26 Sep 2023 03:00:00 GMT
+From: Chase <no.reply.alerts@chase.com>
+To: alex.student@lsu.edu
+Subject: Your account alert
+Date: Tue, 26 Sep 2023 03:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Fri Sep 29 04:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Fri, 29 Sep 2023 04:00:00 GMT
+From: Chegg <support@chegg.com>
+To: alex.student@lsu.edu
+Subject: Your Chegg Study subscription receipt
+Date: Fri, 29 Sep 2023 04:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Mon Oct 02 05:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Mon, 02 Oct 2023 05:00:00 GMT
+From: Quizlet <team@quizlet.com>
+To: alex.student@lsu.edu
+Subject: Confirm your email address
+Date: Mon, 02 Oct 2023 05:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Thu Oct 05 06:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Thu, 05 Oct 2023 06:00:00 GMT
+From: Adobe <message@adobe.com>
+To: alex.student@lsu.edu
+Subject: Welcome to Adobe Creative Cloud
+Date: Thu, 05 Oct 2023 06:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Sun Oct 08 07:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Sun, 08 Oct 2023 07:00:00 GMT
+From: MathWorks <service@mathworks.com>
+To: alex.student@lsu.edu
+Subject: Verify your MathWorks Account
+Date: Sun, 08 Oct 2023 07:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Wed Oct 11 08:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Wed, 11 Oct 2023 08:00:00 GMT
+From: Microsoft account team <account-security-noreply@accountprotection.microsoft.com>
+To: alex.student@lsu.edu
+Subject: Microsoft account security code
+Date: Wed, 11 Oct 2023 08:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Sat Oct 14 09:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Sat, 14 Oct 2023 09:00:00 GMT
+From: Discord <noreply@discord.com>
+To: alex.student@lsu.edu
+Subject: Verify Email Address for Discord
+Date: Sat, 14 Oct 2023 09:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Tue Oct 17 10:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Tue, 17 Oct 2023 10:00:00 GMT
+From: Instagram <security@mail.instagram.com>
+To: alex.student@lsu.edu
+Subject: 123456 is your Instagram code
+Date: Tue, 17 Oct 2023 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Fri Oct 20 11:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Fri, 20 Oct 2023 11:00:00 GMT
+From: Uber Receipts <noreply@uber.com>
+To: alex.student@lsu.edu
+Subject: Your Thursday evening trip with Uber
+Date: Fri, 20 Oct 2023 11:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Mon Oct 23 12:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Mon, 23 Oct 2023 12:00:00 GMT
+From: DoorDash <no-reply@doordash.com>
+To: alex.student@lsu.edu
+Subject: Order Confirmation for Alex from Raising Cane’s
+Date: Mon, 23 Oct 2023 12:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Thu Oct 26 13:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Thu, 26 Oct 2023 13:00:00 GMT
+From: Netflix <info@mailer.netflix.com>
+To: alex.student@lsu.edu
+Subject: Your Netflix membership
+Date: Thu, 26 Oct 2023 13:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Sun Oct 29 14:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Sun, 29 Oct 2023 14:00:00 GMT
+From: Zoom <no-reply@zoom.us>
+To: alex.student@lsu.edu
+Subject: Please activate your Zoom account
+Date: Sun, 29 Oct 2023 14:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Wed Nov 01 15:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Wed, 01 Nov 2023 15:00:00 GMT
+From: Steam <noreply@steampowered.com>
+To: alex.student@lsu.edu
+Subject: Thank you for your Steam purchase!
+Date: Wed, 01 Nov 2023 15:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Sat Nov 04 16:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Sat, 04 Nov 2023 16:00:00 GMT
+From: Southwest Airlines <southwestairlines@ifly.southwest.com>
+To: alex.student@lsu.edu
+Subject: Your trip is booked: confirmation ABC123
+Date: Sat, 04 Nov 2023 16:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Tue Nov 07 17:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Tue, 07 Nov 2023 17:00:00 GMT
+From: UNiDAYS <hello@myunidays.com>
+To: alex.student@lsu.edu
+Subject: Welcome to UNiDAYS — you’re verified
+Date: Tue, 07 Nov 2023 17:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Fri Nov 10 18:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Fri, 10 Nov 2023 18:00:00 GMT
+From: Ticketmaster <customer_support@email.ticketmaster.com>
+To: alex.student@lsu.edu
+Subject: You Got Tickets To LSU vs. Alabama
+Date: Fri, 10 Nov 2023 18:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Mon Nov 13 19:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Mon, 13 Nov 2023 19:00:00 GMT
+From: Grammarly <info@grammarly.com>
+To: alex.student@lsu.edu
+Subject: Reset your password
+Date: Mon, 13 Nov 2023 19:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Thu Nov 16 20:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Thu, 16 Nov 2023 20:00:00 GMT
+From: Duolingo <hello@duolingo.com>
+To: alex.student@lsu.edu
+Subject: =?UTF-8?B?V2VsY29tZSB0byBEdW9saW5nbyDwn6aJ?=
+Date: Thu, 16 Nov 2023 20:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Sun Nov 19 21:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Sun, 19 Nov 2023 21:00:00 GMT
+From: =?utf-8?Q?SheerID_Verification?= <verify@sheerid.com>
+To: alex.student@lsu.edu
+Subject: =?utf-8?Q?You=E2=80=99re_verified_as_a_student?=
+Date: Sun, 19 Nov 2023 21:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Wed Nov 22 22:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Wed, 22 Nov 2023 22:00:00 GMT
+From: Prof. Smith <jsmith@lsu.edu>
+To: alex.student@lsu.edu
+Subject: Re: Homework 4 extension
+Date: Wed, 22 Nov 2023 22:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Sat Nov 25 23:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Sat, 25 Nov 2023 23:00:00 GMT
+From: LSU Registrar <registrar@lsu.edu>
+To: alex.student@lsu.edu
+Subject: Welcome to the Spring semester
+Date: Sat, 25 Nov 2023 23:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Wed Nov 29 00:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Wed, 29 Nov 2023 00:00:00 GMT
+From: Mom <mom.example@gmail.com>
+To: alex.student@lsu.edu
+Subject: Welcome home dinner Sunday
+Date: Wed, 29 Nov 2023 00:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Sat Dec 02 01:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Sat, 02 Dec 2023 01:00:00 GMT
+From: Some Newsletter <news@randomnewsletter.example>
+To: alex.student@lsu.edu
+Subject: This week in tech
+Date: Sat, 02 Dec 2023 01:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Tue Dec 05 02:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Tue, 05 Dec 2023 02:00:00 GMT
+From: Fooapp <hello@fooapp.io>
+To: alex.student@lsu.edu
+Subject: Welcome to Fooapp, let’s get started
+Date: Tue, 05 Dec 2023 02:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Fri Dec 08 03:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Fri, 08 Dec 2023 03:00:00 GMT
+From: Fooapp <billing@fooapp.io>
+To: alex.student@lsu.edu
+Subject: Your Fooapp receipt
+Date: Fri, 08 Dec 2023 03:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Mon Dec 11 04:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Mon, 11 Dec 2023 04:00:00 GMT
+From: Pixel Plant Co <accounts@notify.pixelplant.example>
+To: alex.student@lsu.edu
+Subject: Please confirm your email
+Date: Mon, 11 Dec 2023 04:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+This is a synthetic test message.
+
+
+From 1700000000000000000@xxx Thu Dec 14 05:00:00 2023
+X-GM-THRID: 1700000000000000000
+X-Gmail-Labels: Inbox
+Received: from mail.example (mail.example [192.0.2.1])
+	by mx.example with ESMTPS id abc;
+	Thu, 14 Dec 2023 05:00:00 GMT
+From: Spotify <no-reply@spotify.com>
+To: alex.student@lsu.edu
+Subject: Your Spotify Premium Student
+ renewal reminder
+Date: Thu, 14 Dec 2023 05:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi
+
+>From the team at Spotify: re-verify soon.
+
+Thanks
+
